@@ -125,3 +125,188 @@
             padding: 10px;
             border-radius: 10px;
             border: 2px solid #dddddd;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .khung-video video {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+            background-color: #000;
+        }
+
+        /* CSS cho phần câu lạc bộ */
+        .clb {
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #fafafa;
+            border-left: 4px solid #555555;
+        }
+
+        .clb h3 {
+            color: #222222;
+            font-size: 21px;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .clb p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #444444;
+            margin: 0;
+        }
+
+        footer {
+            background-color: #f8f9fa;
+            padding: 25px;
+            text-align: center;
+            color: #666666;
+            border-top: 1px solid #dddddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Đinh Sơn Hải</h1>
+        <p>Trang web giới thiệu bản thân</p>
+    </header>
+
+    <nav>
+        <a href="#trangchu">Trang chủ</a>
+        <a href="#gioithieu">Thông tin</a>
+        <a href="#sothich">Sở thích</a>
+        <a href="#muctieu">Mục tiêu</a>
+        <a href="#lienhe">Liên hệ</a>
+        <a href="#clb">Câu lạc bộ</a>
+    </nav>
+
+    <div class="gioithieu" id="trangchu">
+        <img src="a1.jpg" alt="Ảnh đại diện Đinh Sơn Hải" class="anh-daidien">
+
+        <h2>Xin chào! Mình là Đinh Sơn Hải</h2>
+
+        <p>
+            Chào mừng mọi người đã ghé thăm trang web cá nhân của mình.
+            Rất vui được làm quen và kết nối với tất cả mọi người!
+        </p>
+    </div>
+
+    <section id="gioithieu">
+        <h2>01. Thông tin cá nhân</h2>
+
+        <p><b>Họ và tên:</b> Đinh Sơn Hải</p>
+        <p><b>Ngày sinh:</b> 01/05/2009</p>
+        <p><b>Số điện thoại:</b> 0332278702</p>
+        <p><b>Email:</b> sonhaidinh246@gmail.com</p>
+    </section>
+
+    <section id="sothich">
+        <h2>02. Sở thích</h2>
+
+        <p>
+            Mình yêu thích khám phá công nghệ, nghe nhạc thư giãn,
+            tham gia các hoạt động thể thao và trải nghiệm những điều mới mẻ mỗi ngày.
+        </p>
+    </section>
+
+    <section id="muctieu">
+        <h2>03. Ước mơ và mục tiêu</h2>
+
+        <p>
+            Không ngừng học hỏi, hoàn thiện bản thân và nỗ lực hết mình
+            để đạt được những mục tiêu đã đề ra trong học tập cũng như cuộc sống.
+        </p>
+    </section>
+
+    <section id="lienhe">
+        <h2>04. Thông tin liên hệ</h2>
+
+        <p>Số điện thoại: 0332278702</p>
+        <p>Email: sonhaidinh246@gmail.com</p>
+
+        <a class="nut" href="tel:0332278702">Gọi điện</a>
+        <a class="nut" href="mailto:sonhaidinh246@gmail.com">Gửi Email</a>
+        </section>
+
+    <section id="video">
+        <h2>05. Video giới thiệu</h2>
+
+        <p>Cùng xem một video ngắn về mình nhé!</p>
+
+        <div class="khung-video">
+            <video src="v1.mp4" controls poster="a1.jpg" preload="metadata">
+                Trình duyệt của bạn không hỗ trợ thẻ video.
+            </video>
+        </div>
+    </section>
+
+    <section id="clb">
+        <h2>07. Các câu lạc bộ THPT Hòn Gai</h2>
+
+        <div class="clb">
+            <h3>Hòn Gai Radio</h3>
+
+            <p>
+                CLB phát thanh học đường, nơi chia sẻ những câu chuyện
+                tuổi học trò, âm nhạc và thông điệp ý nghĩa qua từng số
+                phát sóng. Đây là mái nhà chung cho các bạn yêu thích
+                giọng nói, biên tập nội dung và truyền thông.
+            </p>
+        </div>
+
+        <div class="clb">
+            <h3>Hòn Gai Art Club (Gen 10)</h3>
+
+            <p>
+                Câu lạc bộ nghệ thuật dành cho những tâm hồn sáng tạo,
+                đam mê hội họa, thiết kế và thủ công. Nơi các thành viên
+                cùng nhau tạo nên những tác phẩm độc đáo và làm đẹp thêm
+                đời sống học đường.
+            </p>
+        </div>
+
+        <div class="clb">
+            <h3>Hòn Gai Basketball</h3>
+
+            <p>
+                CLB bóng rổ của trường, tập hợp những bạn trẻ đam mê
+                thể thao, rèn luyện thể lực và tinh thần đồng đội.
+                Đội thường xuyên giao lưu, thi đấu và mang đến những
+                trận cầu sôi động.
+            </p>
+        </div>
+
+        <div class="clb">
+            <h3>Đội Thanh niên xung kích</h3>
+
+            <p>
+                Lực lượng nòng cốt trong các hoạt động Đoàn, phong trào
+                tình nguyện và giữ gìn nề nếp, kỷ luật nhà trường.
+                Luôn sẵn sàng cống hiến sức trẻ, nhiệt huyết vì cộng đồng
+                và các sự kiện lớn của trường.
+            </p>
+        </div>
+
+        <div class="clb">
+            <h3>CLB MC THPT Hòn Gai</h3>
+
+            <p>
+                Nơi rèn luyện sự tự tin, kỹ năng dẫn chương trình và
+                làm chủ sân khấu cho học sinh. Các thành viên của CLB
+                luôn góp phần tạo nên sự chuyên nghiệp và thành công
+                cho các chương trình, sự kiện của trường.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 - Website giới thiệu bản thân | Đinh Sơn Hải</p>
+    </footer>
+
+</body>
+</html>
+        
